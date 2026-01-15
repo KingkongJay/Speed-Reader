@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply m-0 min-h-screen bg-gray-50;
+  }
+}
+
+@layer components {
+  .rsvp-word {
+    transition: opacity 0.05s ease-in-out;
+  }
+
+  .orp-highlight {
+    @apply relative;
+  }
+
+  .control-button {
+    @apply px-4 py-2 rounded-lg font-medium transition-all duration-200;
+  }
+
+  .control-button:hover {
+    @apply transform scale-105;
+  }
+
+  .control-button:active {
+    @apply transform scale-95;
+  }
+}
